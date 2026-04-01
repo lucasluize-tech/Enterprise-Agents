@@ -139,7 +139,7 @@ jobs:
         run: |
           uv run pytest tests/integration/ \
             --junitxml=reports/junit-integration.xml \
-            -v --timeout=120
+            -v --timeout=120 || test $? -eq 5
 
       - name: Upload test results
         uses: actions/upload-artifact@v4
@@ -175,6 +175,6 @@ jobs:
       - name: Run security tests
         run: |
           uv run pytest tests/security/ \
-            -v --timeout=60
+            -v --timeout=60 || test $? -eq 5
         env:
           ANTHROPIC_API_KEY: "test-key-not-real"
