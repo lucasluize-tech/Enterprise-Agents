@@ -1,6 +1,6 @@
 <div align="center">
   <h1 align="center">Enterprise Agents</h1>
-  <h3>An automated content agency platform for the Tech for Seniors niche.</h3>
+  <h3>An automated content agency platform -> Tech For Senior Audience.</h3>
 </div>
 
 <br/>
